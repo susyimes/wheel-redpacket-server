@@ -1,0 +1,13 @@
+{
+  "name": "wheel-redpacket",
+  "version": "1.0.0",
+  "private": true,
+  "description": "红包转盘（带远程同步记录）",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
